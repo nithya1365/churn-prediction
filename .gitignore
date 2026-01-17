@@ -1,0 +1,7 @@
+__pycache__/
+.env
+*.pkl
+*.zip
+venv/
+.env/
+.ipynb_checkpoints/
